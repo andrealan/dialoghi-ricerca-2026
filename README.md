@@ -8,4 +8,4 @@ Università degli Studi di Milano), con le slide degli interventi.
 
 Non incluse le slide di AIS-LAB (Luperto, 251 MB). Quelle di PHuSe (Boccignone, 55 MB) ed EveryWare
 (Mascetti / Civitarese, 41 MB) sono collegate su Google Drive.
-Mancano le slide di LAW e ISLab.
+Mancano le slide di LAW.
