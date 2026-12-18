@@ -8,4 +8,3 @@ Università degli Studi di Milano), con le slide degli interventi.
 
 Le slide di PHuSe (Boccignone, 55 MB) ed EveryWare
 (Mascetti / Civitarese, 41 MB) sono collegate su Google Drive.
-Mancano le slide di LAW.
