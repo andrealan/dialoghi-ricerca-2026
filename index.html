@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dialoghi per la ricerca 2026</title>
+<meta name="claude:search" content="Programma della giornata Dialoghi per la ricerca 2026 del Dipartimento di Informatica dell'Università degli Studi di Milano, con orari, laboratori e relatori. Ogni intervento ha il link alle slide di presentazione su Google Drive. Una scaletta a due sessioni, in blu su fondo bianco, con il sigillo della Minerva in alto a destra, simile al programma di un convegno.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#111827);--ink:light-dark(#1a1a1a,#e9edf3);--mute:light-dark(#444,#b4bdca);--rule:light-dark(#dbe3ee,#2a3547);--navy:light-dark(#1f3864,#a9c1e8);--blue:light-dark(#4f81bd,#7fa6d8);--chipink:light-dark(#fff,#111827)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Calibri,Carlito,"Open Sans",system-ui,sans-serif;overflow-x:clip}
+h1,h2{line-height:1.1;margin:0}
+a{color:inherit}
+.wrap{max-width:1000px;margin:0 auto;padding:0 clamp(16px,4vw,40px)}
+header .wrap{padding-block:clamp(32px,6vw,56px) 8px}
+.top{display:grid;grid-template-columns:minmax(0,1fr) auto;column-gap:24px}.top>*{grid-column:1}
+.logo{grid-column:2!important;grid-row:1/span 2;align-self:start;width:clamp(64px,12vw,110px);height:auto;border-radius:50%;background:#fff}
+.inst{font-size:15px;margin:0 0 14px;line-height:1.5}
+h1{font-size:clamp(36px,6vw,52px);font-weight:400;color:var(--navy);padding-bottom:10px;border-bottom:2px solid var(--blue)}
+.when{font-size:17px;margin:18px 0 0}
+nav{position:sticky;top:0;z-index:2;background:var(--bg);border-bottom:1px solid var(--rule)}
+nav .wrap{display:flex;gap:8px;padding-block:10px;overflow-x:auto}
+nav a{flex:none;text-decoration:none;font-weight:600;color:var(--navy);padding:10px 14px;border-radius:999px;border:1px solid var(--rule)}
+nav a:hover{border-color:var(--blue)}
+section{padding-block:28px 8px}
+h2{font-size:clamp(20px,2.6vw,24px);font-weight:700;color:var(--blue);margin-bottom:12px}
+ol{list-style:none;margin:0;padding:0}
+li{display:grid;grid-template-columns:7.5em minmax(0,1fr) auto;gap:6px 20px;align-items:center;padding:14px 0;border-top:1px solid var(--rule)}
+.t{font-weight:700;font-variant-numeric:tabular-nums}
+.ti{font-size:17px;line-height:1.35}
+.who{font-style:italic;font-size:15px;margin-top:2px;color:var(--mute)}
+.s{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 16px;border-radius:999px;background:var(--navy);color:var(--chipink);text-decoration:none;font-weight:600;font-size:15px;white-space:nowrap}
+.s:hover{background:var(--blue)}
+.s:focus-visible,nav a:focus-visible{outline:3px solid var(--blue);outline-offset:2px}
+.s small{font-size:12px;opacity:.85;font-weight:400}
+.none{font-size:14px;color:var(--mute);white-space:nowrap}
+li.pause{grid-template-columns:7.5em minmax(0,1fr)}
+footer{margin-top:40px;border-top:2px solid var(--blue);color:var(--mute);font-size:14px}
+footer .wrap{padding-block:20px}
+@media(max-width:760px){li{grid-template-columns:minmax(0,1fr)}li.pause{grid-template-columns:auto 1fr}.go{justify-self:start}}
+</style>
+</head>
+<body>
+<header><div class="wrap top">
+  <p class="inst">UNIVERSITÀ DEGLI STUDI DI MILANO<br>Dipartimento di Informatica “Giovanni degli Antoni”</p>
+  <h1>Dialoghi per la ricerca</h1>
+  <p class="when">Giovedì 17 dicembre 2026 &nbsp;|&nbsp; 09:30–12:55</p>
+  <img class="logo" src="minerva.png" alt="Sigillo dell'Università degli Studi di Milano con la Minerva" width="110" height="110">
+</div></header>
+<nav><div class="wrap"><a href="#prima-sessione">Prima sessione · 09:30</a><a href="#seconda-sessione">Seconda sessione · 11:15</a></div></nav>
+<main class="wrap">
+  <section id="prima-sessione">
+    <h2>Interventi dei laboratori</h2>
+    <ol id="s1"></ol>
+  </section>
+  <section id="seconda-sessione">
+    <h2>Interventi dei laboratori · seconda sessione</h2>
+    <ol id="s2"></ol>
+  </section>
+</main>
+<footer><div class="wrap">Le slide sono nella cartella slide/ di questo repository; quelle di EveryWare sono su Google Drive.</div></footer>
+<script>
+{
+const D='https://drive.google.com/file/d/';
+const U=id=>id.startsWith('slide/')?id:D+id+'/view';
+const s1=[
+ ['09:30–09:40','Quantum Computing','LALALab','Carlo Mereghetti','slide/lalalab-mereghetti.pdf','PDF'],
+ ['09:40–09:50','Interazione Intelligente con i robot','AIS-LAB','Matteo Luperto'],
+ ['09:50–10:00',"Intelligenza artificiale per il monitoraggio cognitivo e l'accessibilità dei videogiochi",'EveryWare','Sergio Mascetti / Gabriele Civitarese','1YrO9KQFXp5IkrEnRTm-HKTzL21Jq1PhG','PPTX'],
+ ['10:00–10:10','Human-in-the-world sensing: dai segnali all’inferenza causale','PHuSe','Giuseppe Boccignone'],
+ ['10:10–10:20',"Blending Real and Virtual Sounds in Extended Reality: A User-Centric Framework for Unsupervised Room Acoustics Matching / Sentire l'incomprensibile",'LIM','Davide Fantini / Davide Rocchesso'],
+ ['10:30–10:40','Generative AI and causal analysis in the context of biomedical signal processing','BiSP','Massimo Rivolta','slide/bisp-rivolta.pdf','PDF'],
+ ['10:40–10:50','Ricerca biomedica in AnacletoLab','AnacletoLab','Hari Calzi / Marco Nicolini','slide/anacletolab-calzi-nicolini.pdf','PDF'],
+ ['10:50–11:00','Sistemi intelligenti adattivi, affidabili e distribuiti','IEBIL','Pasquale Coscia','slide/iebil-coscia.pdf','PDF'],
+ ['11:00–11:10','Efficient and trustworthy machine learning @SLIM','SLIM','Dario Malchiodi','slide/slim-malchiodi.pdf','PDF'],
+ ['11:10–11:15','Pausa']
+];
+const s2=[
+ ['11:15–11:25','Formal Methods and Algorithms: Security-by-Design and Quantum Systems','FALSE','Valentina Ciriani','slide/false-ciriani.pptx','PPTX'],
+ ['11:25–11:35','No Kernel Fits All: Competitive SIMD GEMM with MLIR','ADAPT','Federico Bruzzone','slide/adapt-bruzzone.pdf','PDF'],
+ ['11:35–11:45','Fibrazioni di grafi e strutture dati succinte','LAW','Sebastiano Vigna'],
+ ['11:45–11:55','Online Clustering','LAILA','Matteo Papini','slide/laila-papini.pdf','PDF'],
+ ['11:55–12:05','Drone Routing for Exploration','OptLab','Michele Barbato','slide/optlab-barbato.pdf','PDF'],
+ ['12:05–12:15',"Orchestrazione di applicazioni nel cloud-edge continuum: ottimizzazione e intelligenza artificiale a supporto delle decisioni",'CONNETS','Christian Quadri','slide/connets-quadri.pdf','PDF'],
+ ['12:15–12:25','Assurance di Sistemi Basati su Intelligenza Artificiale','SESAR','Nicola Bena','slide/sesar-bena.pdf','PDF'],
+ ['12:25–12:35','PRIN HYBRID 2026: SYNAPSE - SYstem for Nudging and Adaptive Protection against Social Engineering','SPDP','Giovanni Livraga','slide/spdp-livraga-synapse.pdf','PDF'],
+ ['12:35–12:45','Expert-guided Agents for the Digital Humanities','ISLab','Stefano Montanelli'],
+ ['12:45–12:55','La terza missione del Dipartimento','','Chiara Braghin','slide/terza-missione-braghin.pptx','PPTX']
+];
+const row=([t,ti,lab,who,id,fmt])=>who===undefined
+ ?`<li class="pause"><span class="t">${t}</span><span>${ti}</span></li>`
+ :`<li><span class="t">${t}</span><div><div class="ti">${ti}</div><div class="who">${lab?`LAB: ${lab} &nbsp;·&nbsp; `:''}${who}</div></div><div class="go">${id?`<a class="s" href="${U(id)}" target="_blank" rel="noopener">Slide <small>${fmt}</small></a>`:'<span class="none">Slide non disponibili</span>'}</div></li>`;
+document.getElementById('s1').innerHTML=s1.map(row).join('');
+document.getElementById('s2').innerHTML=s2.map(row).join('');
+addEventListener('claude:export',e=>{const m=r=>({Orario:r[0],Titolo:r[1],Laboratorio:r[2]||'',Relatori:r[3]||'',Slide:r[4]?U(r[4]):''});e.detail.setRows('#s1',s1.map(m));e.detail.setRows('#s2',s2.map(m))});
+}
+</script>
+</body>
+</html>
