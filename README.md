@@ -6,6 +6,6 @@ Università degli Studi di Milano), con le slide degli interventi.
 - `index.html`: la pagina del programma; aprila nel browser.
 - `slide/`: le presentazioni dei laboratori.
 
-Non incluse: le slide di AIS-LAB (Luperto), troppo grandi (251 MB). Quelle di EveryWare
-(Mascetti / Civitarese, 41 MB) sono collegate su Google Drive.
+Le slide di AIS-LAB (Luperto, 251 MB) ed EveryWare (Mascetti / Civitarese, 41 MB) sono troppo
+grandi per il repository e sono collegate su Google Drive.
 Mancano le slide di PHuSe, LIM, LAW e ISLab.
